@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://enprotacr7-creator.github.io/tiendaexample/sitemap.xml
